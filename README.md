@@ -14,7 +14,12 @@ By analyzing customer demographics, banking metrics, and activity indicators, bu
 
 ## Dataset
 
-This project uses a **Kiwibank customer churn dataset obtained from Kaggle**. The dataset contains demographic information, banking metrics, and customer activity indicators that can help identify patterns associated with customer churn.
+This project uses the "Customer Churn Analysis of Kiwibank" dataset, publicly 
+available on Kaggle. The dataset contains demographic information, banking 
+metrics, and customer activity indicators that can help identify patterns 
+associated with customer churn.
+
+**Source:** [Customer Churn Analysis of Kiwibank – Kaggle](https://www.kaggle.com/datasets/smmmmmmmmmmmm/customer-churn-analysis-of-kiwibank)
 
 ### Key Features
 
@@ -82,4 +87,6 @@ Understanding churn patterns allows financial institutions to identify **at-risk
 
 ## Dataset Source
 
-Kaggle – Kiwibank Customer Churn Dataset
+Kaggle – [Customer Churn Analysis of Kiwibank](https://www.kaggle.com/datasets/smmmmmmmmmmmm/customer-churn-analysis-of-kiwibank)
+
+![Dashboard Screenshot](screenshots/dashboard.png)
