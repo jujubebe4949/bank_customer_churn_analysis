@@ -91,7 +91,7 @@ Kaggle – [Customer Churn Analysis of Kiwibank](https://www.kaggle.com/datasets
 
 ## Dashboard(Interactive Features)
 
-![Dashboard Overview](screenshots/dashboard_main.png)
+![Dashboard Overview](Bank Customer Churn Analysis.png)
 
 Clicking the insight button reveals key findings without cluttering the main view.
 Slicers for Region, Age Group, and Number of Products allow dynamic filtering.
