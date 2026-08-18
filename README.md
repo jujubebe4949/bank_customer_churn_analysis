@@ -89,10 +89,3 @@ Understanding churn patterns allows financial institutions to identify **at-risk
 
 Kaggle – [Customer Churn Analysis of Kiwibank](https://www.kaggle.com/datasets/smmmmmmmmmmmm/customer-churn-analysis-of-kiwibank)
 
-## Dashboard(Interactive Features)
-
-![Dashboard Overview](Bank Customer Churn Analysis.png)
-
-Clicking the insight button reveals key findings without cluttering the main view.
-Slicers for Region, Age Group, and Number of Products allow dynamic filtering.
-
