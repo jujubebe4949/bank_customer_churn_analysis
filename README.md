@@ -4,7 +4,7 @@
 
 An end-to-end analysis of 10,000 bank customers using **SQL, Python and Power BI**: data quality checks, segment analysis, statistical testing, a simple predictive model and an interactive dashboard.
 
-![Power BI dashboard](images/dashboard.png)
+![Power BI dashboard](dashboard.png)
 
 ---
 
@@ -18,7 +18,7 @@ An end-to-end analysis of 10,000 bank customers using **SQL, Python and Power BI
 | 4 | **Two products is the sweet spot** | 7.6% churn with two products vs 27.7% with one |
 | 5 | **Region is not a meaningful driver** | Churn ranges from 18.6% to 22.6% across cities, but the difference is not statistically significant (chi-square p ≈ 0.26) |
 
-![Churn by age group and activity](images/churn_by_age_activity.png)
+![Churn by age group and activity](churn_by_age_activity.png)
 
 ## Recommendations
 
@@ -44,8 +44,8 @@ An end-to-end analysis of 10,000 bank customers using **SQL, Python and Power BI
 | `churn_analysis.ipynb` | Python notebook: data checks, segment analysis, chi-square tests, logistic regression |
 | `churn_analysis.sql` | SQL queries for data checks and segment churn rates |
 | `Bank Customer Churn Analysis Dashboard.pbix` | Power BI dashboard |
-| `data/churn_data.csv` | Dataset used in the analysis |
-| `images/` | Dashboard screenshot and charts |
+| `churn_data.csv` | Dataset used in the analysis |
+| `dashboard.png`, `churn_by_age_activity.png` | Dashboard screenshot and chart |
 
 ## Tools
 
